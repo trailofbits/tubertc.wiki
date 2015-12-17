@@ -1,4 +1,4 @@
-Alternatives
+Hosted Alternatives
 * appear.in
 * bluejeans.com
 * talky.io
@@ -21,6 +21,5 @@ Code
 * https://code.google.com/p/rfc5766-turn-server/
 * http://simplewebrtc.com/
 
-
-
-https://www.twilio.com/webrtc
+Libraries
+* https://www.twilio.com/webrtc
