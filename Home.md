@@ -1,12 +1,13 @@
 Hosted Alternatives
-* appear.in
-* bluejeans.com
-* talky.io
-* icecomm.io
-* tokbox.com/opentok
-* room.co
-* vline.com
-* getaroom.io
+* https://appear.in/
+* https://bluejeans.com/
+* https://talky.io/
+* https://icecomm.io/
+* https://tokbox.com/opentok
+* https://room.co/
+* https://vline.com/
+* https://getaroom.io/
+* https://appr.tc/
 
 Tutorials
 * https://hacks.mozilla.org/2013/05/embedding-webrtc-video-chat-right-into-your-website/
